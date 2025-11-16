@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MauiAppHotel.SobrePage"
+    Title="Sobre">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="App Hotel"
+               FontSize="28"
+               HorizontalOptions="Center"
+               FontAttributes="Bold"/>
+
+        <Label Text="Desenvolvedor: Beatriz"
+               FontSize="20"/>
+
+        <Label Text="Ano: 2025"
+               FontSize="20"/>
+
+        <Label Text="Atividade de Desenvolvimento de Sistemas"
+               FontSize="18"/>
+    </VerticalStackLayout>
+
+</ContentPage>
